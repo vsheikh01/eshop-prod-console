@@ -43,3 +43,4 @@ Quick Pay, Cart Purchase Changes
 Recent Changes
 changes
 New Changes
+Quick Pump Integration Changes
